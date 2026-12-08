@@ -228,6 +228,7 @@
 - **MultiSports** (2021): ~3,200 clips · 37,701 actions · 902k boxes. [Official](https://deeperaction.github.io/datasets/multisports.html)
 - **SportsMOT** (2023): 240 clips · basketball/football/volleyball MOT. [Official](https://deeperaction.github.io/datasets/sportsmot.html)
 - **TeamTrack** (2024): 4M+ boxes · soccer/basketball/handball. [Official](https://atomscott.github.io/TeamTrack/)
+- **Leo Graded Predictions** (2026): 1,838 graded NFL, NBA and MLB games and calls · pregame win probabilities frozen before the start, with results · CC BY 4.0. [Official](https://ndhorizon.com/data-feed/)
 
 ---
 
